@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+- [Testnet Sunset](https://github.com/multiversx/mx-explorer-dapp/pull/248)
+
 - ## [[2.4.1](https://github.com/multiversx/mx-explorer-dapp/pull/247)] - 2026-10-20
 
 - [Handle transaction pool is too large to be displayed](https://github.com/multiversx/mx-explorer-dapp/pull/246)

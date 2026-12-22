@@ -40,7 +40,6 @@ body:
       options:
         - Mainnet
         - Devnet
-        - Testnet
     validations:
       required: true
   - type: textarea
