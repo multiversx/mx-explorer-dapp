@@ -6,7 +6,7 @@ This file provides guidance to AI Agents when working with code in this reposito
 
 ## Project
 
-MultiversX Blockchain Explorer — a React + Redux Toolkit SPA for browsing the MultiversX Network (mainnet, testnet, devnet). Built with Vite, deployed at `explorer.multiversx.com`.
+MultiversX Blockchain Explorer — a React + Redux Toolkit SPA for browsing the MultiversX Network (mainnet, devnet). Built with Vite, deployed at `explorer.multiversx.com`.
 
 ---
 
@@ -20,7 +20,7 @@ cp src/config/config.devnet.ts src/config/index.ts
 pnpm run start-devnet       # copies config + starts dev server → https://localhost:3002
 
 pnpm run start-mainnet      # mainnet
-pnpm run start-testnet      # testnet
+pnpm run start-devnet       # devnet
 
 # Build
 pnpm run build-devnet
