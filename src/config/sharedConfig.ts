@@ -44,11 +44,6 @@ export const links: NetworkUrlType[] = [
     url: 'https://explorer.multiversx.com'
   },
   {
-    id: 'testnet',
-    name: 'Testnet',
-    url: 'https://testnet-explorer.multiversx.com'
-  },
-  {
     id: 'devnet',
     name: 'Devnet',
     url: 'https://devnet-explorer.multiversx.com'
