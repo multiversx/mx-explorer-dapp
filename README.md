@@ -11,7 +11,6 @@ This project was bootstrapped with [Vite](https://vitejs.dev/guide/).
 ## Deployments
 
 [![deploy-devnet](https://github.com/multiversx/mx-explorer-dapp/actions/workflows/deploy-devnet.yml/badge.svg)](https://github.com/multiversx/mx-explorer-dapp/actions/workflows/deploy-devnet.yml)
-[![deploy-testnet](https://github.com/multiversx/mx-explorer-dapp/actions/workflows/deploy-testnet.yml/badge.svg)](https://github.com/multiversx/mx-explorer-dapp/actions/workflows/deploy-testnet.yml)
 
 ## Requirements
 

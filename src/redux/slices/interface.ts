@@ -13,14 +13,6 @@ export type InterfaceSliceType = {
 };
 
 export function getInitialInterfaceState(): InterfaceSliceType {
-  // TODO: Uncomment when multiples themes are available
-  // const media = window.matchMedia('(prefers-color-scheme: dark)')?.matches;
-  // const systemTheme = media ? ThemesEnum.default : ThemesEnum.default;
-
-  // const defaultTheme = Boolean(import.meta.env.VITE_APP_TESTNET)
-  //   ? ThemesEnum.testnet
-  //   : systemTheme;
-
   return {
     activeTheme: ThemesEnum.default,
     explorerOrigin: {

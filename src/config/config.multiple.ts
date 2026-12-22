@@ -11,19 +11,6 @@ export * from './sharedConfig';
 export const networks: NetworkType[] = [
   {
     default: true,
-    id: 'testnet',
-    name: 'Testnet',
-    chainId: 'T',
-    adapter: 'api',
-    theme: 'testnet',
-    egldLabel: 'xEGLD',
-    walletAddress: 'https://testnet-wallet.multiversx.com/',
-    explorerAddress: 'https://testnet-explorer.multiversx.com/',
-    nftExplorerAddress: 'https://testnet.xspotlight.com',
-    apiAddress: 'https://testnet-api.multiversx.com',
-    updatesWebsocketUrl: 'https://testnet-socket-api.multiversx.com'
-  },
-  {
     id: 'devnet',
     name: 'Devnet',
     chainId: 'D',
